@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
 """
 外星仔加速器（com.etalien.booster）自动看广告领时长脚本
-思路完全沿用「汽水音乐自动看广告脚本」：ADB 截图 -> OCR 找文字 -> 点坐标
+
+思路与初始框架来自开源项目 cvabm/qishui（汽水音乐自动看广告）：
+    https://github.com/cvabm/qishui
+本版本针对外星仔加速器改写：ADB 截图 -> OCR 找文字 -> 点坐标
 
 用法：
     python etalien_auto.py                # 自动循环，一直看到你按 Ctrl+C
