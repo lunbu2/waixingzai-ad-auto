@@ -1,0 +1,16 @@
+# 运行产物（含手机截图、使用记录、日志，不上传）
+debug_clicks/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
